@@ -1,0 +1,10 @@
+No.,Risk,Why it is real,Response,Owner
+1,The savings do not appear,No officer has been timed; the base case loses money,Time the work before and during the pilot; stop at gate 2 if needed,Head of Retail Lending
+2,Forged papers that agree get through,The attack test did it,"Check income outside the file, on every loan",Fraud Risk
+3,Both readers misread a figure the same way,18 of 610 planted cases passed,One file in ten checked in full by an officer,Credit Operations
+4,Officers stop looking and just agree,Known risk; RBI names automation bias,"Planted errors, blind decisions, override counts",Chief Risk Officer
+5,Customer data is exposed or used wrongly,Page images go to an outside provider; new data law from May 2027,Settle where reading runs before the pilot; delete images on a fixed schedule,Data Protection Officer
+6,No independent validator in time,The prototype never had one,"Appoint one in the first 30 days; no validator, no pilot",Chief Risk Officer
+7,Links to the loan system run late,Depends on the current vendor,Pilot can run beside the system; no large link spend before gate 2,Chief Information Officer
+8,"The AI provider changes the model, the price or the service",One provider supplies every model today,Contract exit terms; retest on each change; rules-only fallback,Chief Information Officer
+9,Some groups of customers are treated unfairly,Made-up files cannot show this,Test outcomes on real closed files at gate 1 and every quarter,Chief Risk Officer
