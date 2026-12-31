@@ -49,3 +49,7 @@ where the arithmetic puts it, and the pilot replaces the estimates with timings.
 - The prototype behind the plan was tested on made-up files only.
 
 Prototype: [origination-precheck](https://github.com/anuragthakur73/origination-precheck).
+
+## Licence
+
+[MIT](LICENSE): free to use, change and share, with the copyright notice kept. Figures and text quoted from other sources stay under their owners' terms.
