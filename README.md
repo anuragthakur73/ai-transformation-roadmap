@@ -14,7 +14,7 @@ else here describes that bank, and no bank's internal material is used.
 | File | What it is |
 | --- | --- |
 | [roadmap.pdf](roadmap.pdf) | The plan, 12 pages: where to start, 12 months with four gates, first 30 days, RBI compliance, cost and benefit, risks, people, stop rules |
-| [cost-model.xlsx](cost-model.xlsx) | Low, base and high cases with live formulas. Change the inputs on the Assumptions sheet |
+| [cost-model.xlsx](cost-model.xlsx) | Low, base and high cases and the sensitivity table, all with live formulas. Change the inputs on the Assumptions sheet |
 | [risk-register.csv](risk-register.csv) | Nine risks with the reason, response and owner |
 | [charts/](charts/) | Gantt chart, risk matrix, running total and sensitivity |
 
@@ -38,13 +38,14 @@ else here describes that bank, and no bank's internal material is used.
 | 25 to 104 | Shrink |
 | Below 25 | Stop |
 
-The base case assumes 56 minutes.
+The base case assumes 56 minutes, which means Shrink. The High estimate is 88. So with every other input at its base value,
+time saved alone is not expected to reach 105, the point where later spending pays back by the end of year 3. The bar stays
+where the arithmetic puts it, and the pilot replaces the estimates with timings.
 
 ## What is not proven
 
-- No officer has been timed. The minutes saved are largely one banker's estimate.
+- No officer has been timed. The minutes saved are estimates: three officers' own for the pre-check, and one banker's for the rest.
 - Engineer, hosting, link and validation costs are assumptions, not vendor quotes.
 - The prototype behind the plan was tested on made-up files only.
-- The Sensitivity sheet holds results from separate runs. It does not update when you change an input.
 
 Prototype: [origination-precheck](https://github.com/anuragthakur73/origination-precheck).
